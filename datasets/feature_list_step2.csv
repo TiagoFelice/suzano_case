@@ -1,0 +1,179 @@
+feature_name
+ev_min_us_mm
+ev_max_us_mm
+ano
+receita_us_mm
+ebitda_us_mm
+mg_ebitdapct
+divliq_us_mm
+capex_us_mm
+ev_est_us_mm
+ev_ebitda
+nnum_plantas
+cap_k_ton
+utiliz_pct
+autossuf_celulosepct
+suzano_ja_fornece
+dist_porto_km
+score_est_industrial_0_10
+ev_pago_us_mm_x
+alavancagem_divliq_ebitda
+ev_pago_us_mm_y
+receptiv_alta
+receptiv_média
+sinergias_celulose_100% sbs virgem — integração direta com celulose eucalipto suzano. elim. dependência spot gera us$60-90mm sinergia cogs anual.
+sinergias_celulose_bear island va em conversão — pode receber celulose virgem suzano. hampton roads (porto tier 1) a 100km do mill.
+sinergias_celulose_compra board virgem e reciclado no spot. worcester ma: 80km de boston (porto tier 2). acesso ne industrial denso.
+sinergias_celulose_compra celulose sbs/cuk no spot — suzano assume fornecimento. ~us$30-50mm sinergia anual de celulose. qsr = clientes cpg estáveis.
+"sinergias_celulose_compra sbs virgem no spot. buffalo ny = hub industrial (steel, food). acesso ao lago erie (great lakes) e porto de buffalo."
+sinergias_celulose_compra sbs virgem no spot. dfw = 4º maior hub logístico eua. tx é 2º maior estado industrial. acesso ao porto de houston.
+sinergias_celulose_compra sbs virgem no spot. hub midwest (wi) com acesso a chicago great lakes → st. lawrence → atlântico.
+sinergias_celulose_compra sbs virgem no spot. ok = hub agro-industrial (sul eua). porto de tulsa (rio arkansas) acessa gulf coast.
+sinergias_celulose_compra sbs/crb no spot. se footprint alinha com pine bluff/waynesville. porto savannah = acesso celulose suzano diretamente.
+sinergias_celulose_compra sbs/cuk virgem + crb. wa west coast = porto seattle/tacoma tier 1. mn hub agro-alimentar. suzano pode assumir supply.
+sinergias_celulose_compra sbs/cuk virgem no spot (~100% dependência). integração com pine bluff/waynesville reduz cogs em ~8-12%. sinergia anual est. us$15-25mm.
+sinergias_celulose_compra sbs/cuk virgem no spot — maior volumes unitários de celulose entre os targets small/mid. sinergia nacional de supply chain.
+sinergias_celulose_compra sbs/cuk virgem no spot. cobertura ne+midwest+south. oh great lakes hub. suzano pode assumir supply chain.
+sinergias_celulose_compra sbs/cuk virgem no spot. integração direta com celulose suzano. ne eua é mercado cpg denso.
+sinergias_celulose_compra sbs/cuk virgem no spot. ne footprint (ny/nj) complementa outras aquisições. porto ny/nj tier 1 = maior porto eua.
+sinergias_celulose_compra sbs/cuk virgem no spot. presença fl e ut diversifica footprint suzano além do se. midwest + sun belt coverage.
+sinergias_celulose_compra sbs/cuk virgem no spot. wi great lakes hub (green bay/chicago). az phoenix = sun belt gateway.
+"sinergias_celulose_crb reciclado — sinergia de celulose virgem menor, mas suzano pode introduzir mix de fibra virgem para upgrade de qualidade de produto."
+sinergias_celulose_integração vertical da cadeia: board (pine bluff ar) → extrusão/laminação (waynesville nc) → converting pactiv. suzano controla agora os 2 primeiros elos. flexibilidade para atender outros clientes além da pactiv.
+sinergias_celulose_mill integrado = suzano substitui 100% da celulose virgem spot comprada externamente pela pactiv. eucalipto suzano alimenta o mill diretamente via cadeia vertical. sinergia cogs estimada us$30-50mm/ano (gestão suzano).
+"proximidade_do_deal_alta — 4ª geração busca sucessão. adquiriu zumbev (fev 2025), sinal de expansão que pode acelerar venda. abordagem direta recomendada."
+proximidade_do_deal_alta — acionistas públicos abertos a oferta premium. conselho avalia strategic alternatives. única empresa 100% sbs no mercado.
+proximidade_do_deal_alta — cascades anunciou revisão de portfólio na. processo de desinvestimento em andamento. urgência financeira real.
+proximidade_do_deal_alta — empresa com cultura de m&a (cresceu por aquisições). receptiva a deal estratégico. membro fundador do setor.
+proximidade_do_deal_alta — empresa familiar madura sem herdeiro evidente. membro ativo do paperboard packaging council = visibilidade alta.
+"proximidade_do_deal_alta — empresa pequena regional, família busca liquidez. deal rápido possível via m&a broker."
+"proximidade_do_deal_alta — empresa pública pequena sob pressão, receptiva a aquisição. atual proprietário busca saída desde 2020."
+proximidade_do_deal_alta — família em modo de crescimento agressivo. busca parceiro estratégico para próxima fase. abordagem direta recomendada.
+proximidade_do_deal_alta — mill rock capital buscando evento de liquidez. plataforma pronta para venda estratégica em 2025-27.
+proximidade_do_deal_alta — one rock vintage 2019 = janela 2024-2026. processo de venda estruturado provável. bancos já mapeando compradores.
+"proximidade_do_deal_alta — pe buscando saída. ativo pequeno, deal rápido possível via processo de venda bilateral."
+proximidade_do_deal_alta — pfingsten típico 5-7 anos vintage. aberto a venda estratégica. processo competitivo provável em 2025-26.
+proximidade_do_deal_alta — supremex focada canadá. ativos us são não-core. cfo já sinalizou possível desinvestimento em press releases.
+"proximidade_do_deal_alta — vidya brands vintage 2022, janela 2025-27. processo de venda estruturado esperado."
+proximidade_do_deal_concluída — processo iniciado em fev/2024 pela pactiv como 'strategic alternatives review'. suzano anunciou em jul/2024 e fechou em out/2024. deal direto negociado bilateralmente.
+proximidade_do_deal_média — empresa familiar sem pe. abordagem direta necessária. receptividade depende de geração atual da família.
+proximidade_do_deal_média — família crescendo organicamente; parceria estratégica pode ser mais fácil que venda total num primeiro momento.
+proximidade_do_deal_média — fundadora ativa mas envelhecendo. certificação women-owned 2024 = vitrine para venda a parceiro estratégico.
+proximidade_do_deal_média — huhtamaki discute revisão de portfólio. divisão na é não-core vs. foco europeu. janela de oportunidade aberta.
+proximidade_do_deal_negociada como pacote único com pine bluff. sem processo de venda separado. ativos complementares vendidos em bloco por us$110mm total.
+"plantas_estados_cidades_ga (augusta mill principal), ar, id (lewiston)"
+"plantas_estados_cidades_ga, fl, tx, sc, tn, va, nc, al, ky — se+sul eua"
+"plantas_estados_cidades_ks (hq), mn (st. paul), nc (winston-salem), oh (norwalk), ga (marietta), ma (lowell), tn (memphis)"
+plantas_estados_cidades_ky (hebron — mega-plant 500k sqft)
+"plantas_estados_cidades_ma (westminster principal), ct (waterbury), nj"
+"plantas_estados_cidades_ma (worcester hq), ct, ri"
+"plantas_estados_cidades_mi (fulton mill principal), oh, nc, fl + europa"
+"plantas_estados_cidades_ne (omaha hq), fl (jacksonville), ut (clearfield)"
+"plantas_estados_cidades_ny (albany principal), nj, ct, ma"
+"plantas_estados_cidades_ny (buffalo hq), pa"
+"plantas_estados_cidades_oh (twinsburg+cleveland hq), ma, va, ny, ok + 2"
+"plantas_estados_cidades_ok (pryor hq), tn (nashville)"
+"plantas_estados_cidades_pa (fort washington hq), ny (baldwinsville mill), nc (greensboro), oh, ky + outros"
+plantas_estados_cidades_tx (mansfield — dfw metropolitan)
+"plantas_estados_cidades_va (bear island mill), pa, nj, ny, ca + canadá"
+"plantas_estados_cidades_wa (renton hq), mn, ct (s.windsor), oh + 2"
+"plantas_estados_cidades_wi (de pere hq, shawano), az (phoenix)"
+"plantas_estados_cidades_wi (kenosha hq), in (elkhart)"
+"certificac_es_fda, iso 9001"
+"certificac_es_fsc, fda, iso 9001"
+"certificac_es_fsc, iso 14001, brc, fda"
+"certificac_es_fsc, sfi, fda"
+"certificac_es_fsc, sfi, fda, iso 9001"
+"certificac_es_fsc, sfi, fda, iso 9001, wbenc"
+"certificac_es_fsc, sfi, iso 14001, brc"
+"certificac_es_fsc, sfi, iso 9001"
+"certificac_es_fsc, sfi, iso 9001, fda"
+"certificac_es_fsc, sfi, sqf, fda"
+integrada_vert_0
+integrada_vert_1
+"integrada_vert_não (recebe
+board do pb)"
+"integrada_vert_sim (mill
+integrado)"
+cidade_hq_albany
+cidade_hq_ashland
+cidade_hq_atlanta
+cidade_hq_buffalo
+cidade_hq_de pere
+cidade_hq_fort washington
+cidade_hq_fulton
+cidade_hq_hebron
+cidade_hq_kenosha
+cidade_hq_mansfield
+cidade_hq_omaha
+cidade_hq_prairie village
+cidade_hq_pryor
+cidade_hq_renton
+cidade_hq_twinsburg
+cidade_hq_westminster
+cidade_hq_worcester
+estado_ar
+estado_ga
+estado_ks
+estado_ky
+estado_ma
+estado_mi
+estado_nc
+estado_ne
+estado_ny
+estado_oh
+estado_ok
+estado_pa
+estado_tx
+estado_va
+estado_wa
+estado_wi
+porto_mais_proximo_porto chicago (lago michigan)
+porto_mais_proximo_porto cleveland (lago erie)
+"porto_mais_proximo_porto de boston, ma"
+porto_mais_proximo_porto de buffalo (lago erie)
+"porto_mais_proximo_porto de houston, tx"
+"porto_mais_proximo_porto de philadelphia, pa"
+porto_mais_proximo_porto de pine bluff (rio arkansas)
+"porto_mais_proximo_porto de savannah, ga"
+"porto_mais_proximo_porto de wilmington (nc)
+ou charleston (sc)"
+porto_mais_proximo_porto fluvial louisville / ohio river
+porto_mais_proximo_porto green bay (lago michigan)
+porto_mais_proximo_porto hampton roads / baltimore
+"porto_mais_proximo_porto new york/newark, nj"
+porto_mais_proximo_porto nola via mississipi (fluvial)
+"porto_mais_proximo_porto seattle/tacoma, wa"
+porto_mais_proximo_porto toledo/detroit (lago erie)
+porto_mais_proximo_porto tulsa (rio arkansas) → gulf
+tier_porto_tier 1 – great lakes
+tier_porto_tier 1 – gulf major
+tier_porto_tier 1 – maior porto eua
+tier_porto_tier 1 – major export
+tier_porto_tier 1 – ne industrial
+tier_porto_tier 1 – pacific nw
+"tier_porto_tier 1 – se atlantic
+(wilmington) /
+tier 1 – top 5 eua
+(charleston)"
+tier_porto_tier 1 – top 2 eua
+tier_porto_tier 2 – fluvial
+"tier_porto_tier 2 – fluvial
+(ftz, canal 9pés)"
+tier_porto_tier 2 – fluvial/river
+tier_porto_tier 2 – inland river
+tier_porto_tier 2 – ne regional
+pot_greenfield_alta
+pot_greenfield_baixa
+pot_greenfield_média
+propor_cao_16.4%
+propor_cao_83.6%
+status_venda_concluída — out/2024
+"tipo_instalacao_mill integrado
+(celulose → board)"
+"tipo_instalacao_planta de extrusão
+(extrusão/laminação)"
+"certificac_es_normas_fda 21 cfr, fsc, iso 9001:2015"
+"certificac_es_normas_fda 21 cfr, fsc, sfi, iso 9001:2015, brc/iop, rainforest alliance (em certificação sob suzano)"
+cidade_pine bluff
+cidade_waynesville
